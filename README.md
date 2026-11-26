@@ -2,7 +2,7 @@
 
 MCA project using machine learning to predict heart disease and group patients into Low, Medium and High risk levels, with explanations of each prediction.
 
-Author: [your name]  |  Guide: [sir's name]  |  Year: [year]
+Author:    |  AKASH MONDAL |    Year: [2026]
 
 ## Problem
 Heart disease is a leading cause of death worldwide, and many cases are found late. This project builds a decision-support model that predicts heart disease from routine clinical data, converts predictions into relative risk levels, and explains which factors drive each prediction.
